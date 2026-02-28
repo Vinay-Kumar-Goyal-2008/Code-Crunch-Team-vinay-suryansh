@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────────────
+# Duality AI Offroad Segmentation — CodeCrunch
+# Tested on: Kaggle T4 / P100  |  Python 3.10
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────
+
+# Deep learning core
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Segmentation models (DeepLabV3+ / FPN + encoders)
+segmentation-models-pytorch==0.3.3
+
+# MiT-B2 encoder (required for V3) + EfficientNet-B2 (V4)
+timm>=0.9.0
+
+# Augmentation
+albumentations>=1.3.0
+
+# Image I/O
+opencv-python>=4.7.0       # use opencv-python-headless in Colab/server
+Pillow>=9.0.0
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.65.0
+matplotlib>=3.7.0          # for visualization / generate_report.py
+
+# DOCX report generation (optional — only needed to regenerate hackathon_report.docx)
+python-docx>=1.1.0
